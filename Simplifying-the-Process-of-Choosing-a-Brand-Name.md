@@ -2,7 +2,7 @@ For some, choosing a domain name isn’t a great deal. They simply choose a keyw
 
 _Thus, before you settle for a domain name, you should go through the below listed points. _
 
-**Choose a defining domain name **
+**Choose a defining domain name**
 
 The domain name has to be relevant to the nature of the business. The domain name should be so appropriate that it defines your specialization or the objective of your business. 
 
