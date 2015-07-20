@@ -1,6 +1,6 @@
 For some, choosing a domain name isn’t a great deal. They simply choose a keyword or the company’s name as the domain name, but the process isn’t so simple. Deciding on the domain name is a process, wherein multiple crucial factors are needed to be considered. This is the decision that further impacts the future of your website. 
 
-_Thus, before you settle for a domain name, you should go through the below listed points. _
+_Thus, before you settle for a domain name, you should go through the below listed points._
 
 **Choose a defining domain name**
 
